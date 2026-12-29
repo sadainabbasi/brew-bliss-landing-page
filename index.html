@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brew & Bliss Café — freshly brewed coffee, warm bites, and good moments.">
+  <title>Brew &amp; Bliss Café | Coffee & Good Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Brew and Bliss home"><span>☕</span> Brew <em>&amp;</em> Bliss</a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a class="nav-cta" href="#menu">Explore Menu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">YOUR HAPPY PLACE, EVERY DAY</p>
+        <h1>Good coffee.<br><span>Better moments.</span></h1>
+        <p class="hero-copy">Slow down, take a sip, and enjoy the little things. Your favourite cup is waiting.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Discover our menu <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#about">Our story</a>
+        </div>
+        <div class="hero-note"><span class="rating">★★★★★</span> Made with care, served with a smile.</div>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div class="intro-image" role="img" aria-label="A freshly prepared cappuccino on a café table">
+          <div class="image-tag">Freshly brewed daily</div>
+        </div>
+        <div class="intro-text">
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>More than coffee.<br><span>It's a feeling.</span></h2>
+          <p>At Brew &amp; Bliss, we believe the best days begin with a great cup of coffee. We bring together carefully selected beans, comforting treats, and a welcoming space where everyone can feel at home.</p>
+          <p>Whether you're catching up with friends or taking a quiet break, there's always a seat for you.</p>
+          <a class="text-link" href="#visit">Come say hello <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MADE TO BRIGHTEN YOUR DAY</p>
+          <h2>Favourites from <span>our menu</span></h2>
+          <p>A few delicious reasons to make this your next coffee stop.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-photo photo-latte" role="img" aria-label="Latte coffee"></div>
+            <div class="menu-info"><div><h3>Velvet Latte</h3><p>Espresso with smooth steamed milk.</p></div><strong>Rs. 450</strong></div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-cappuccino" role="img" aria-label="Cappuccino coffee"></div>
+            <div class="menu-info"><div><h3>Classic Cappuccino</h3><p>Rich espresso with a soft foam finish.</p></div><strong>Rs. 420</strong></div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-croissant" role="img" aria-label="Fresh croissant"></div>
+            <div class="menu-info"><div><h3>Butter Croissant</h3><p>Flaky, golden, and baked fresh.</p></div><strong>Rs. 300</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section-pad">
+      <div class="container features-grid">
+        <div><span class="feature-icon" aria-hidden="true">✦</span><h3>Quality ingredients</h3><p>Thoughtfully selected ingredients in every cup and bite.</p></div>
+        <div><span class="feature-icon" aria-hidden="true">♡</span><h3>A welcoming space</h3><p>A relaxed corner for conversations, ideas, and quiet moments.</p></div>
+        <div><span class="feature-icon" aria-hidden="true">☼</span><h3>Made with care</h3><p>Friendly service and freshly prepared favourites, every day.</p></div>
+      </div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="container visit-inner">
+        <p class="eyebrow">WE'LL SAVE YOU A SEAT</p>
+        <h2>Your next good moment<br>starts <span>right here.</span></h2>
+        <p>Drop by for your daily coffee, a sweet treat, or a little time for yourself.</p>
+        <a class="button button-primary" href="mailto:hello@brewandbliss.example">Get in touch <span aria-hidden="true">→</span></a>
+        <div class="visit-details"><span>Mon – Sun · 9:00 AM – 10:00 PM</span><span>hello@brewandbliss.example</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#home"><span>☕</span> Brew <em>&amp;</em> Bliss</a>
+      <p>© 2026 Brew &amp; Bliss Café. Fictional student project.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
